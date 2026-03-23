@@ -2,7 +2,6 @@ from pynput import mouse
 import pyautogui
 import time
 import cv2
-import webcolors
 import os
 
 def pressionar(x, y, button, pressed):
